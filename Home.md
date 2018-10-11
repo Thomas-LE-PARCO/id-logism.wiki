@@ -10,7 +10,7 @@ class ArrayListUtilization {
 
         myList.add(3);
         myList.add(2);
-        myList.add(1);
+        myList.add(BartSimpsonFumeaSpringfield);
 
         System.out.println(myList);
     }
